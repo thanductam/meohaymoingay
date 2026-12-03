@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Hình vẽ tay kiểu bảng trắng: chảo dầu bốc cháy + nắp vung -->
+  <g stroke="#1B1B1F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 40 C168 92 150 120 150 160 C150 196 174 220 200 220 C226 220 250 196 250 160 C250 120 232 92 200 40 Z" fill="#F08A2C"/>
+    <path d="M200 118 C186 142 178 156 178 176 C178 194 188 204 200 204 C212 204 222 194 222 176 C222 156 214 142 200 118 Z" fill="#E23A4A" stroke-width="0"/>
+    <path d="M130 120 C112 150 104 166 104 186 C104 206 118 220 134 220 C150 220 162 208 162 190 C162 168 148 150 130 120 Z" fill="#F08A2C"/>
+    <path d="M272 120 C290 150 298 166 298 186 C298 206 284 220 268 220 C252 220 240 208 240 190 C240 168 254 150 272 120 Z" fill="#F08A2C"/>
+    <!-- chao -->
+    <path d="M70 222 L330 222 C322 262 290 276 200 276 C110 276 78 262 70 222 Z" fill="#3a3a40"/>
+    <path d="M330 232 L382 222"/>
+  </g>
+</svg>
